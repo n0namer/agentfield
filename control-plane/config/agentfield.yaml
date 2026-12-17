@@ -9,7 +9,7 @@ agentfield:
     cleanup_interval: 5m
     batch_size: 200
     preserve_recent_duration: 1h
-    stale_execution_timeout: 10m
+    stale_execution_timeout: 30m
     # max_retries only rewinds stale workflow rows to pending; no dispatcher
     # re-enqueues them, so do not rely on it for execution retries.
     max_retries: 0

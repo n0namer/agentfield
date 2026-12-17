@@ -28,3 +28,17 @@ For non-trivial AI-assisted development, parallel Codex work, or a fresh agent s
 - Ruflo owns logical DAG/retrieval/accepted learning; CrewSync owns live claims/leases/fencing; official Codex is the bounded repository executor. Worker or CrewSync DONE is candidate evidence only.
 - Preserve all project-local safety, approval, outbound, deploy and mutation restrictions in this file and the active BMad artifacts.
 <!-- shared-ruflo-factory:end -->
+
+<!-- bmad-loop-crewsync:start -->
+## BMAD, BMad Loop and CrewSync
+
+For work that uses BMAD, BMad Loop, or CrewSync, follow the shared contract at `C:/Users/Рафик/.codex/instructions/bmad-loop-crewsync.md`.
+
+- Read current brownfield evidence and the relevant `errors.md` entries before changing behavior. Use existing project artifacts; do not create a competing plan, status file, or BMAD dispatcher.
+- No project-local BMAD story/task authority or CrewSync adapter binding is currently identified in this repository. The contributor task issue and its linked issue remain the visible task record; verify any newer project authority before work. Do not claim CrewSync synchronization until its project source/config and actual client readback are established.
+- BMad Loop is the sole BMAD story dispatcher when BMAD is used. Assigned workers execute their story without starting another Loop, App Server manager, scheduler, or worktree orchestration layer.
+- Establish one terminal-DONE authority from the existing project task record before treating work as DONE. Worker status, QA PASS, and any CrewSync mirror are evidence only. If CrewSync is later configured, preserve stable task identity, owner, dependencies, lifecycle receipts, and durable pending receipts; verify writes by authoritative readback.
+- Keep work on genuinely independent modules parallel where useful, with one integrator for shared interfaces and one owner for shared Git-index changes. Do not impose task time or token caps; respect actual provider quotas and retry AI POSTs only after confirmed HTTP 429 with safe backoff.
+- The shared helper `C:/Users/Рафик/.codex/tools/bmad-crewsync.mjs` is available, but instructions do not configure a project adapter or prove synchronization. Use only after the repository's authority and source binding are explicitly established.
+
+<!-- bmad-loop-crewsync:end -->
